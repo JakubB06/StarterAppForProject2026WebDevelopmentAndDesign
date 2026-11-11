@@ -4,8 +4,8 @@
     "name": "Morning Blend Coffee",
     "category": "Coffee",
     "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
-    "price": 12.5,
-    "image": "/images/products/product-1.svg",
+    "price": 50,
+    "image": "/images/products/Morning_blend_coffee.png",
     "alt": "Placeholder image for Morning Blend Coffee"
   },
   {
@@ -79,6 +79,14 @@
     "price": 18.5,
     "image": "/images/products/product-9.svg",
     "alt": "Placeholder image for Travel Mug"
+  },
+  {
+    "id": "10",
+    "name": "French Press",
+    "category": "Brewing",
+    "description": "Press for coffee",
+    "price": 25,
+    "image": "/images/products/french_press.jpg",
+    "alt": "Placeholder image for French Press"
   }
-
 ]
