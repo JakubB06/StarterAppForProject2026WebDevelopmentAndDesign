@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../css/styles.css"],
+  "sourcesContent": ["html,\r\nbody {\r\n    width: 90%;\r\n    margin: 0 auto;\r\n    padding: 0px;\r\n}\r\n\r\nnav ul {\r\n    list-style: none;\r\n    padding-left: 0;\r\n}\r\n\r\nnav li {\r\n    display: inline;\r\n\r\n}\r\n\r\n.active {\r\n    color: white;\r\n    background-color: green;\r\n    padding: 0.5em;\r\n}\r\n\r\nnav ul li a:hover {\r\n    color: white;\r\n    background-color: rgb(100, 0, 27);\r\n}\r\n\r\np {\r\n    color: blue;\r\n}\r\n\r\n\r\n\r\n\r\n\r\n"],
+  "mappings": "AAAA,KACA,KACI,MAAO,IAFX,OAGY,EAAE,KAHd,QAIa,CACb,CAEA,IAAI,GACA,WAAY,KACZ,aAAc,CAClB,CAEA,IAAI,GACA,QAAS,MAEb,CAEA,CAAC,OACG,MAAO,KACP,iBAAkB,MAnBtB,QAoBa,IACb,CAEA,IAAI,GAAG,GAAG,CAAC,OACP,MAAO,KACP,iBAAkB,OACtB,CAEA,EACI,MAAO,IACX",
+  "names": []
+}

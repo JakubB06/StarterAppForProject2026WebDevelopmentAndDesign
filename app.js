@@ -2,11 +2,14 @@
 const express = require('express');
 // load handlebars
 const exphbs = require('express-handlebars');
+const compression = require('compression');
 
 // instantiate express
 const app = express();
 
 const PORT = 3000;
+
+app.use(compression());
 
 // configure express to use handlebars as templating engine
 app.engine(
@@ -39,7 +42,10 @@ app.set('views',  'views');
 
 // where to find static files - css, images, js
 
-app.use(express.static('public'));
+app.use(express.static('public', {
+  maxAge: '1y',
+  immutable: true
+}));
 
 // home page or home route
 app.get('/', (req, res) => {
